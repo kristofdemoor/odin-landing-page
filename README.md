@@ -1,2 +1,6 @@
 # odin-landing-page
-Odin Foundation Course - Project Landing Page
+## The Odin Project - Foundation Course
+
+### Project Landing Page
+
+Source: https://www.theodinproject.com/lessons/foundations-recipes
